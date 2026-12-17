@@ -1,3 +1,5 @@
+### Siehe "06_Theorie_Strings.ipynb"
+
 ### 1. Indexierung – einzelne Zeichen ansprechen
 # Ein String (Zeichenkette, Typ str) ist eine Folge von Zeichen. Jedes Zeichen eines Strings hat eine Position (Index). 
 # Die Zählung beginnt bei 0. Mit eckigen Klammern [] greift man auf ein einzelnes Zeichen zu.
