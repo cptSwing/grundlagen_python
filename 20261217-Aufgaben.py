@@ -123,7 +123,7 @@ print(f'ex_7_1 -> Das letzte Oktett liegt{" " if 0 < int(ex_7_2_ip_oktett_4) < 2
 # Zerlege die Zeile mit `split()` und gib Datum und Uhrzeit (die ersten beiden Teile) aus.
 ex_7_3_log = "2024-06-25 12:30:05 ERROR Datenbank nicht erreichbar"
 ex_7_3_datum, ex_7_3_uhrzeit, *rest = ex_7_3_log.split()
-print(f'ex_7_3 -> Die Log-Zeile {"ist" if ex_7_3_log.startswith("2024") else "ist nicht"} aus dem Jahr 2024, und es handelt sich{" " if "ERROR" in ex_7_3_log else " nicht "}um einen Error. Sie stammt vom {ex_7_3_datum}, um {ex_7_3_uhrzeit}')
+print(f'ex_7_3 -> Die Log-Zeile ist{" " if ex_7_3_log.startswith("2024") else " nicht "}aus dem Jahr 2024, und es handelt sich{" " if "ERROR" in ex_7_3_log else " nicht "}um einen Error. Sie stammt vom {ex_7_3_datum}, um {ex_7_3_uhrzeit}')
 
 # Übung 4: Konfigurationszeile robust parsen
 # Aus einer SSH-Konfigurationszeile soll Schlüssel und Wert getrennt werden. 
